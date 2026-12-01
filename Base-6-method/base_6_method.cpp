@@ -1,6 +1,7 @@
 #include <iostream>
 #include <list>
 #include <cmath>
+#include <string>
 
 using namespace std;
 
@@ -59,8 +60,8 @@ int main()
     }
     prime_list.push_front(2);
 
-    if (count == 1){
-        cout << "There are 0 prime numbers between 1 and 1" << endl;
+    if (count < 2){
+        cout << "There are 0 prime numbers between 1 and " << count << endl;
     }
     else{
         string text = "[";

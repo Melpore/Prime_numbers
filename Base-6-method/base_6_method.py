@@ -2,7 +2,7 @@
 from math import sqrt
 
 # count is the upper limit of the range
-count = int(input("Type in the uppper limit: "))
+count = int(input("Type in the upper limit: "))
 
 # An option to not use the user input option
 # count = 1000000
@@ -43,8 +43,8 @@ if prime_list[-1] > count:
     prime_list.pop(-1)
 prime_list.insert(0, 2)
  
-if count == 1:
-     print("There are 0 prime numbers between 1 and 1")
+if count < 2:
+     print("There are 0 prime numbers between 1 and " + str(count))
 else:
     print(prime_list)
     print("There are " + str(len(prime_list)) +
