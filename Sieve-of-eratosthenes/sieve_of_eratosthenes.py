@@ -1,7 +1,7 @@
 # Calculates and lists the prime numbers from 1 to a given range
 
 # count is the upper limit of the range
-count = int(input("Type in the uppper limit: "))
+count = int(input("Type in the upper limit: "))
 
 # An option to not use the user input option
 # count = 10000000

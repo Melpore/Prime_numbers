@@ -1,6 +1,7 @@
 // Calculates and lists the prime numbers from 1 to a given range
 #include <iostream>
 #include <vector>
+#include <string>
 
 using namespace std;
 
