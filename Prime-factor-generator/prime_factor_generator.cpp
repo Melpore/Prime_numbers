@@ -1,6 +1,7 @@
 // A program which calculates all of the prime factors of a number
 #include <iostream>
 #include <list>
+#include <string>
 
 using namespace std;
 
@@ -40,3 +41,8 @@ int main()
     text.pop_back();
 
     text += "]";
+
+    cout << text << endl;
+
+    return 0;
+}
